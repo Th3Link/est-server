@@ -29,7 +29,7 @@ rustls-webpki = { version = "0.103", default-features = false, features = ["ring
 schemars = "1.2.3"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-serde-saphyr = { version = "2", default-features = false, features = ["serialize"] }
+serde-saphyr = { version = "3", default-features = false, features = ["serialize"] }
 socket2 = { version = "0.6", features = ["all"] }
 thiserror = "2"
 time = "0.3"
